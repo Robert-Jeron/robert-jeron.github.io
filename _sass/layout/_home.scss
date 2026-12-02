@@ -4,13 +4,16 @@
 
 .home__intro {
   display: grid;
-  gap: 1.5rem;
+  gap: 1rem clamp(1.5rem, 4vw, 3rem);
   align-items: start;
 
-  @media (min-width: 48em) {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 18rem);
-    gap: clamp(1.5rem, 4vw, 3rem);
+  @media (min-width: 36em) {
+    grid-template-columns: minmax(0, 1fr) clamp(9rem, 20vw, 12rem);
   }
+}
+
+.home__heading {
+  grid-column: 1 / -1;
 
   h1 {
     margin-bottom: 0.4rem;
@@ -18,7 +21,7 @@
   }
 
   .home__role {
-    margin-bottom: 1.25rem;
+    margin-bottom: 0;
     font-size: 1.1em;
     font-weight: 600;
   }
@@ -36,7 +39,8 @@
 .home__photo {
   display: block;
   margin: 0;
-  max-width: 18rem;
+  max-width: 12rem;
+  justify-self: end;
 
   img {
     display: block;

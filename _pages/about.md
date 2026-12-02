@@ -6,11 +6,13 @@ author_profile: false
 ---
 
 <section class="home__intro" aria-labelledby="profile-name">
-  <div>
+  <header class="home__heading">
     <h1 id="profile-name">{{ page.title | escape }}</h1>
     <p class="home__role">Research Associate at Ruhr University Bochum</p>
+  </header>
 
-    <p>I am a research associate at the <a href="https://www.dks.ruhr-uni-bochum.de/">Chair of Digital Communication Systems</a> at <a href="https://www.ruhr-uni-bochum.de/en">Ruhr University Bochum</a>, Germany. I completed my doctorate (Dr.-Ing., summa cum laude) there in 2026 under the supervision of <a href="https://www.dks.ruhr-uni-bochum.de/en/profiles/aydin-sezgin/">Prof. Aydin Sezgin</a>.</p>
+  <div>
+    <p>I am a research associate at the <a href="https://www.dks.ruhr-uni-bochum.de/">Chair of Digital Communication Systems</a> at <a href="https://www.ruhr-uni-bochum.de/en">Ruhr University Bochum</a>, Germany. I completed my doctorate (Dr.-Ing.) there in 2026 under the supervision of <a href="https://www.dks.ruhr-uni-bochum.de/en/profiles/aydin-sezgin/">Prof. Aydin Sezgin</a>.</p>
 
     <p>My research focuses on <strong>resilient wireless networks</strong>, <strong>joint communication and computing</strong>, and <strong>AI-native 6G systems</strong>. I develop optimization and learning methods for cloud and edge networks, with an emphasis on resource allocation under uncertainty, federated learning, and agentic AI.</p>
 
@@ -65,6 +67,6 @@ I co-organized tutorials on AI-native joint communication and computing at IEEE 
 
 <h2 id="education">Education</h2>
 
-- **2026 · Dr.-Ing., Ruhr University Bochum (summa cum laude).** Dissertation: *Resilient and Efficient Wireless Networks: Joint Communication, Computing, and AI-Native Architectures*.
+- **2026 · Dr.-Ing., Ruhr University Bochum.** Dissertation: *Resilient and Efficient Wireless Networks: Joint Communication, Computing, and AI-Native Architectures*.
 - **2021 · M.Sc. in Electrical Engineering and Information Technology, Ruhr University Bochum.** Specialization in communications engineering. Recipient of the VDE Rhein-Ruhr Graduate Student Award.
 - **2019 · B.Sc. in Electrical Engineering and Information Technology, Ruhr University Bochum.**
