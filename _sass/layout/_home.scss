@@ -1,0 +1,53 @@
+#main.home {
+  max-width: 62rem;
+}
+
+.home__intro {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+
+  @media (min-width: 48em) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 18rem);
+    gap: clamp(1.5rem, 4vw, 3rem);
+  }
+
+  h1 {
+    margin-bottom: 0.4rem;
+    font-size: clamp(2rem, 4.5vw, 3rem);
+  }
+
+  .home__role {
+    margin-bottom: 1.25rem;
+    font-size: 1.1em;
+    font-weight: 600;
+  }
+}
+
+.home__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home__photo {
+  display: block;
+  margin: 0;
+  max-width: 18rem;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+  }
+
+  figcaption {
+    margin: 0.4rem 0 0;
+    font-size: 0.8125rem;
+    text-align: right;
+  }
+}
