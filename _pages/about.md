@@ -11,9 +11,13 @@ author_profile: false
     <p class="home__role">Research Associate at Ruhr University Bochum</p>
   </header>
 
-  <div>
-    <p>I am a research associate at the <a href="https://www.dks.ruhr-uni-bochum.de/">Chair of Digital Communication Systems</a> at <a href="https://www.ruhr-uni-bochum.de/en">Ruhr University Bochum</a>, Germany. I completed my doctorate (Dr.-Ing.) there in 2026 under the supervision of <a href="https://www.dks.ruhr-uni-bochum.de/en/profiles/aydin-sezgin/">Prof. Aydin Sezgin</a>.</p>
+  <p class="home__opening">I am a research associate at the <a href="https://www.dks.ruhr-uni-bochum.de/">Chair of Digital Communication Systems</a> at <a href="https://www.ruhr-uni-bochum.de/en">Ruhr University Bochum</a>, Germany. I completed my doctorate (Dr.-Ing.) there in 2026 under the supervision of <a href="https://www.dks.ruhr-uni-bochum.de/en/profiles/aydin-sezgin/">Prof. Aydin Sezgin</a>.</p>
+  <figure class="home__photo">
+    <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Portrait of Robert-Jeron Reifert" width="8256" height="5504" fetchpriority="high">
+    <figcaption>© RUB, Marquard</figcaption>
+  </figure>
 
+  <div class="home__details">
     <p>My research focuses on <strong>resilient wireless networks</strong>, <strong>joint communication and computing</strong>, and <strong>AI-native 6G systems</strong>. I develop optimization and learning methods for cloud and edge networks, with an emphasis on resource allocation under uncertainty, federated learning, and agentic AI.</p>
 
     <p>I received my B.Sc. in 2019 and M.Sc. in 2021 in Electrical Engineering and Information Technology from Ruhr University Bochum.</p>
@@ -23,10 +27,6 @@ author_profile: false
       <li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>
     </ul>
   </div>
-  <figure class="home__photo">
-    <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Portrait of Robert-Jeron Reifert" width="8256" height="5504" fetchpriority="high">
-    <figcaption>© RUB, Marquard</figcaption>
-  </figure>
 </section>
 
 <h2 id="news">News</h2>
@@ -68,5 +68,5 @@ I co-organized tutorials on AI-native joint communication and computing at IEEE 
 <h2 id="education">Education</h2>
 
 - **2026 · Dr.-Ing., Ruhr University Bochum.** Dissertation: *Resilient and Efficient Wireless Networks: Joint Communication, Computing, and AI-Native Architectures*.
-- **2021 · M.Sc. in Electrical Engineering and Information Technology, Ruhr University Bochum.** Specialization in communications engineering. Recipient of the VDE Rhein-Ruhr Graduate Student Award.
+- **2021 · M.Sc. in Electrical Engineering and Information Technology, Ruhr University Bochum.** Specialization in communications engineering. Recipient of the [VDE Rhein-Ruhr Graduate Student Award](https://www.vde-rhein-ruhr.de/de/youngnet-regional/studium/preise-fuer-hervorragende-studienabschluesse/preise-studienabschluesse-2021).
 - **2019 · B.Sc. in Electrical Engineering and Information Technology, Ruhr University Bochum.**

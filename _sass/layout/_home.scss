@@ -4,12 +4,18 @@
 
 .home__intro {
   display: grid;
-  gap: 1rem clamp(1.5rem, 4vw, 3rem);
+  grid-template-columns: minmax(0, 1fr) clamp(5rem, 19vw, 9rem);
+  gap: 1rem clamp(0.75rem, 3vw, 2rem);
   align-items: start;
+}
 
-  @media (min-width: 36em) {
-    grid-template-columns: minmax(0, 1fr) clamp(9rem, 20vw, 12rem);
-  }
+.home__intro .home__opening {
+  margin-bottom: 0;
+  grid-column: 1;
+}
+
+.home__details {
+  grid-column: 1 / -1;
 }
 
 .home__heading {
@@ -39,8 +45,7 @@
 .home__photo {
   display: block;
   margin: 0;
-  max-width: 12rem;
-  justify-self: end;
+  grid-column: 2;
 
   img {
     display: block;
@@ -53,5 +58,15 @@
     margin: 0.4rem 0 0;
     font-size: 0.8125rem;
     text-align: right;
+  }
+}
+
+@media (min-width: 36em) {
+  .home__details {
+    grid-column: 1;
+  }
+
+  .home__photo {
+    grid-row: 2 / span 2;
   }
 }
