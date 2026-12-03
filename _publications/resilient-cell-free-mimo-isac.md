@@ -8,5 +8,3 @@ excerpt: |
 
   [arXiv](https://arxiv.org/abs/2611.03054)
 ---
-
-{{ page.excerpt }}

@@ -31,6 +31,8 @@ author_profile: false
 
 <h2 id="news">News</h2>
 
+<div class="home__panel home__panel--news" role="region" aria-labelledby="news" tabindex="0" markdown="1">
+
 - **Nov 2026.** Our [paper on resilient cell-free MIMO ISAC under uncertainties](https://arxiv.org/abs/2611.03054) is available on arXiv.
 - **Oct 2026.** Our [paper on uncertainty-aware federated learning for XR systems](https://arxiv.org/abs/2610.21969) is available on arXiv.
 - **May 2026.** I defended my PhD dissertation on resilient and efficient wireless networks at Ruhr University Bochum.
@@ -49,21 +51,23 @@ author_profile: false
 - **Jun 2021.** Our [paper on rate-splitting multiple access in cache-aided cloud radio access networks](https://arxiv.org/abs/2106.00369) is available on arXiv.
 - **Apr 2021.** Our [paper on distributed resource management in cache-enabled multi-cloud radio access networks](https://arxiv.org/abs/2104.03664) is available on arXiv.
 
+</div>
+
 <h2 id="publications">Publications</h2>
 
 See all publications on [Google Scholar]({{ site.author.googlescholar }}).
 
-{% assign publications = site.publications | sort: "date" | reverse %}
-{% for publication in publications %}
-### [{{ publication.title }}]({{ publication.url | relative_url }})
-
-{% assign publication_year = publication.date | date: "%Y" %}
-*{{ publication.venue }}*, {{ publication.publication_year | default: publication_year }}
-
-{{ publication.excerpt }}
-{% endfor %}
-
-[Publication archive]({{ '/publications/' | relative_url }})
+<div class="home__panel home__panel--publications" role="region" aria-labelledby="publications" tabindex="0">
+  {% assign publications = site.publications | sort: "date" | reverse %}
+  {% for publication in publications %}
+    {% assign publication_year = publication.date | date: "%Y" %}
+    <article class="home__publication">
+      <h3>{{ publication.title | escape }}</h3>
+      <p><em>{{ publication.venue | escape }}</em>, {{ publication.publication_year | default: publication_year }}</p>
+      {{ publication.excerpt | markdownify }}
+    </article>
+  {% endfor %}
+</div>
 
 <h2 id="experience">Experience</h2>
 

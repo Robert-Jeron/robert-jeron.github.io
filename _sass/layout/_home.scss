@@ -4,7 +4,7 @@
 
 .home__intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(5.5rem, 21vw, 10.5rem);
+  grid-template-columns: minmax(0, 1fr) clamp(7.33rem, 28vw, 14rem);
   gap: 1rem clamp(0.75rem, 3vw, 2rem);
   align-items: start;
 }
@@ -51,6 +51,9 @@
     display: block;
     width: 100%;
     height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: 70% center;
     border-radius: 0.5rem;
   }
 
@@ -58,6 +61,49 @@
     margin: 0.4rem 0 0;
     font-size: 0.8125rem;
     text-align: right;
+  }
+}
+
+.home__panel {
+  overflow: auto;
+  scrollbar-gutter: stable;
+  padding: clamp(0.75rem, 2vw, 1.25rem);
+  border: 1px solid var(--global-border-color);
+  border-radius: 0.5rem;
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+}
+
+.home__panel--news {
+  max-height: clamp(10rem, 55vh, 15rem);
+
+  ul {
+    margin-bottom: 0;
+  }
+}
+
+.home__panel--publications {
+  max-height: clamp(13rem, 65vh, 28rem);
+}
+
+.home__publication {
+  overflow-wrap: anywhere;
+
+  h3 {
+    margin-top: 0;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+
+  & + & {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--global-border-color);
   }
 }
 
