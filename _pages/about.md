@@ -82,7 +82,7 @@ See all publications on [Google Scholar]({{ site.author.googlescholar }}).
 
 *July 2021–present*
 
-I develop and evaluate signal processing and optimization algorithms for resilient wireless networks. My work includes numerical simulations, experiments with software-defined radios, contributions to funded research projects, and teaching and student supervision.
+At the Chair of Digital Communication Systems at Ruhr University Bochum, I research resilient and efficient wireless networks that integrate computing across cloud, edge, and hybrid architectures. I develop signal processing and optimization algorithms and explore methods based on agentic AI, large language models, mixtures of experts, and deep and federated learning. I validate these methods through simulations in Python and MATLAB and experiments with software-defined radios. I also coordinate work in publicly funded projects such as ReMiX, 6G-ANNA, and 6GEM/6GEM+, contribute to funding proposals and reports, publish and present research internationally, deliver tutorials, and supervise student theses and seminars.
 
 ### Student Research Assistant, Ruhr University Bochum
 
@@ -90,8 +90,9 @@ I develop and evaluate signal processing and optimization algorithms for resilie
 
 I worked on optimization, wireless communications, and machine learning at the Chair of Digital Communication Systems.
 
+
 <h2 id="education">Education</h2>
 
-- **2026 · Dr.-Ing., Ruhr University Bochum.** Dissertation: *Resilient and Efficient Wireless Networks: Joint Communication, Computing, and AI-Native Architectures*.
-- **2021 · M.Sc. in Electrical Engineering and Information Technology, Ruhr University Bochum.** Specialization in communications engineering. Recipient of the [VDE Rhein-Ruhr Graduate Student Award](https://www.vde-rhein-ruhr.de/de/youngnet-regional/studium/preise-fuer-hervorragende-studienabschluesse/preise-studienabschluesse-2021).
-- **2019 · B.Sc. in Electrical Engineering and Information Technology, Ruhr University Bochum.**
+- **2026 · Dr.-Ing., Ruhr University Bochum.** Dissertation: *Resilient and Efficient Wireless Networks: Joint Communication, Computing, and AI-Native Architectures* · [Published version](https://doi.org/10.13154/294-14776).
+- **2021 · M.Sc. in Electrical Engineering and Information Technology, Ruhr University Bochum.** Specialization in communications engineering. Master's thesis: *Energy Efficiency Optimization in Downlink Multi-Cloud Radio Access Networks*. Recipient of the [VDE Rhein-Ruhr Graduate Student Award](https://www.vde-rhein-ruhr.de/de/youngnet-regional/studium/preise-fuer-hervorragende-studienabschluesse/preise-studienabschluesse-2021).
+- **2019 · B.Sc. in Electrical Engineering and Information Technology, Ruhr University Bochum.** Specialization in information technology. Bachelor's thesis: *Rate Splitting with UAV-Assisted Cloud-Radio Access Networks (C-RAN)*.
