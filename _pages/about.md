@@ -71,9 +71,10 @@ See all publications on [Google Scholar]({{ site.author.googlescholar }}).
 
 <h2 id="tutorials">Tutorials</h2>
 
-- **IEEE VTC2024-Spring** · [Multi-Tier Computing in Decentralized 6G Communication Networks](https://events.vtsociety.org/vtc2024-spring/conference-sessions/tutorials-available/t5-multi-tier-computing-in-decentralized-6g-communication-networks/)
-- **IEEE ICMLCN 2025** · [AI-Native Joint Communication and Computation in 6G Networks and Beyond](https://icmlcn2025.ieee-icmlcn.org/program/tutorials#A2)
+- **IEEE VTC2027-Spring** · \[accepted for presentation\] [Joint Computing and Networking in 6G Networks in the Age of Agentic AI](https://events.vtsociety.org/vtc2027-spring/current-tutorials/t10/)
 - **IEEE ICDCS 2025** · [AI-Native Joint Communication and Computation in 6G Networks and Beyond](https://icdcs2025.icdcs.org/tutorial-ai-native-joint-communication-and-computation-in-6g-networks-and-beyond/) · [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11262672)
+- **IEEE ICMLCN 2025** · [AI-Native Joint Communication and Computation in 6G Networks and Beyond](https://icmlcn2025.ieee-icmlcn.org/program/tutorials#A2)
+- **IEEE VTC2024-Spring** · [Multi-Tier Computing in Decentralized 6G Communication Networks](https://events.vtsociety.org/vtc2024-spring/conference-sessions/tutorials-available/t5-multi-tier-computing-in-decentralized-6g-communication-networks/)
 
 <h2 id="experience">Experience</h2>
 
