@@ -31,8 +31,23 @@ author_profile: false
 
 <h2 id="news">News</h2>
 
+- **Nov 2026.** Our [paper on resilient cell-free MIMO ISAC under uncertainties](https://arxiv.org/abs/2611.03054) is available on arXiv.
 - **Oct 2026.** Our [paper on uncertainty-aware federated learning for XR systems](https://arxiv.org/abs/2610.21969) is available on arXiv.
 - **May 2026.** I defended my PhD dissertation on resilient and efficient wireless networks at Ruhr University Bochum.
+- **May 2026.** Our [paper on agentic AI for joint computing and networking](https://arxiv.org/abs/2605.02911) is available on arXiv.
+- **Feb 2026.** Our [paper on deep unfolded fractional optimization for robust throughput](https://arxiv.org/abs/2602.06062) is available on arXiv.
+- **Sep 2025.** Our [6G resilience white paper](https://arxiv.org/abs/2509.09005) is available on arXiv.
+- **Apr 2025.** Our [paper on accelerating wireless network recovery with RIS](https://arxiv.org/abs/2504.11589) is available on arXiv.
+- **Dec 2024.** Our [tutorial paper on resilience and criticality in 6G](https://arxiv.org/abs/2412.03661) is available on arXiv.
+- **Jun 2024.** Our [paper on joint uncertainty injection for robust communication and computation](https://arxiv.org/abs/2406.03548) is available on arXiv.
+- **Oct 2023.** Our [paper on extended reality via cooperative NOMA in hybrid cloud and edge networks](https://arxiv.org/abs/2310.06874) is available on arXiv.
+- **Nov 2022.** Our [paper on optimizing the age of information in mixed-critical wireless networks](https://arxiv.org/abs/2211.05797) is available on arXiv.
+- **Nov 2022.** Our [paper on RIS-enhanced resilience in cell-free MIMO](https://arxiv.org/abs/2211.00094) is available on arXiv.
+- **Oct 2022.** Our [paper on joint communication and computation in hybrid cloud and edge networks](https://arxiv.org/abs/2210.02090) is available on arXiv.
+- **Apr 2022.** Our [paper on resilience for mixed-critical wireless network resource management](https://arxiv.org/abs/2204.11878) is available on arXiv.
+- **Feb 2022.** Our [paper on energy efficiency in rate-splitting multiple access with mixed criticality](https://arxiv.org/abs/2202.07951) is available on arXiv.
+- **Jun 2021.** Our [paper on rate-splitting multiple access in cache-aided cloud radio access networks](https://arxiv.org/abs/2106.00369) is available on arXiv.
+- **Apr 2021.** Our [paper on distributed resource management in cache-enabled multi-cloud radio access networks](https://arxiv.org/abs/2104.03664) is available on arXiv.
 
 <h2 id="publications">Publications</h2>
 
@@ -42,7 +57,8 @@ See all publications on [Google Scholar]({{ site.author.googlescholar }}).
 {% for publication in publications %}
 ### [{{ publication.title }}]({{ publication.url | relative_url }})
 
-*{{ publication.venue }}*, {{ publication.date | date: "%Y" }}
+{% assign publication_year = publication.date | date: "%Y" %}
+*{{ publication.venue }}*, {{ publication.publication_year | default: publication_year }}
 
 {{ publication.excerpt }}
 {% endfor %}

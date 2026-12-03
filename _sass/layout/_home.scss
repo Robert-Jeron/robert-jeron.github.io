@@ -4,7 +4,7 @@
 
 .home__intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(5rem, 19vw, 9rem);
+  grid-template-columns: minmax(0, 1fr) clamp(5.5rem, 21vw, 10.5rem);
   gap: 1rem clamp(0.75rem, 3vw, 2rem);
   align-items: start;
 }
