@@ -69,6 +69,12 @@ See all publications on [Google Scholar]({{ site.author.googlescholar }}).
   {% endfor %}
 </div>
 
+<h2 id="tutorials">Tutorials</h2>
+
+- **IEEE VTC2024-Spring** · [Multi-Tier Computing in Decentralized 6G Communication Networks](https://events.vtsociety.org/vtc2024-spring/conference-sessions/tutorials-available/t5-multi-tier-computing-in-decentralized-6g-communication-networks/)
+- **IEEE ICMLCN 2025** · [AI-Native Joint Communication and Computation in 6G Networks and Beyond](https://icmlcn2025.ieee-icmlcn.org/program/tutorials#A2)
+- **IEEE ICDCS 2025** · [AI-Native Joint Communication and Computation in 6G Networks and Beyond](https://icdcs2025.icdcs.org/tutorial-ai-native-joint-communication-and-computation-in-6g-networks-and-beyond/) · [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11262672)
+
 <h2 id="experience">Experience</h2>
 
 ### Research Associate, Ruhr University Bochum
@@ -82,8 +88,6 @@ I develop and evaluate signal processing and optimization algorithms for resilie
 *May 2018–June 2021*
 
 I worked on optimization, wireless communications, and machine learning at the Chair of Digital Communication Systems.
-
-I co-organized tutorials on AI-native joint communication and computing at IEEE VTC-Spring, ICMLCN, and ICDCS.
 
 <h2 id="education">Education</h2>
 
