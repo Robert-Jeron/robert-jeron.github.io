@@ -33,6 +33,7 @@ author_profile: false
 
 <div class="home__panel home__panel--news" role="region" aria-labelledby="news" tabindex="0" markdown="1">
 
+- **Dec 7, 2026.** Currently attending the [IEEE Global Communications Conference (GLOBECOM)](https://globecom2026.ieee-globecom.org/) in Macao. 
 - **Dec 3, 2026.** I presented “Agentic AI-Based Joint Computing and Networking via Mixture of Experts and Large Language Models” at the 45th meeting of the [ITG Specialist Group on Applied Information Theory](https://www.ant.uni-bremen.de/ait/) at TU Dortmund University. The meeting focused on *Next Generation Computing and Communications*. [Program](https://www.ant.uni-bremen.de/ait/programm/Programm_Oktober%202026_Dortmund.pdf)
 - **Nov 2026.** Our [paper on resilient cell-free MIMO ISAC under uncertainties](https://arxiv.org/abs/2611.03054) is available on arXiv.
 - **Oct 2026.** Our [paper on uncertainty-aware federated learning for XR systems](https://arxiv.org/abs/2610.21969) is available on arXiv.
