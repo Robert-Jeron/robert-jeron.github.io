@@ -1,0 +1,20 @@
+{% assign publication_year = include.publication.date | date: "%Y" %}
+{% assign publication_figure = include.publication.featured_figure %}
+<article class="home__publication{% if include.show_summary and publication_figure %} home__publication--illustrated{% endif %}">
+  <div>
+    <h4>{{ include.publication.title | escape }}</h4>
+    <p><em>{{ include.publication.venue | escape }}</em>, {{ include.publication.publication_year | default: publication_year }}</p>
+    {% if include.show_summary %}
+      <p>{{ include.publication.featured_summary | escape }}</p>
+    {% endif %}
+    {{ include.publication.excerpt | markdownify }}
+  </div>
+  {% if include.show_summary and publication_figure %}
+    {% assign figure_url = publication_figure.path | relative_url %}
+    <figure class="home__publication-figure">
+      <a href="{{ figure_url }}">
+        <img src="{{ figure_url }}" alt="{{ publication_figure.alt | escape }}" width="{{ publication_figure.width }}" height="{{ publication_figure.height }}" loading="lazy" decoding="async">
+      </a>
+    </figure>
+  {% endif %}
+</article>

@@ -89,11 +89,16 @@
   max-height: clamp(13rem, 65vh, 28rem);
 }
 
+.home__featured-publications {
+  margin-bottom: 2rem;
+}
+
 .home__publication {
   overflow-wrap: anywhere;
 
-  h3 {
+  h4 {
     margin-top: 0;
+    font-size: $type-size-5;
   }
 
   p:last-child {
@@ -107,6 +112,21 @@
   }
 }
 
+.home__publication-figure {
+  margin: 0.75rem 0 0;
+  max-width: 24rem;
+
+  a {
+    display: block;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
 @media (min-width: 36em) {
   .home__details {
     grid-column: 1;
@@ -114,5 +134,18 @@
 
   .home__photo {
     grid-row: 2 / span 2;
+  }
+}
+
+@media (min-width: 48em) {
+  .home__publication--illustrated {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 38%);
+    gap: 1.5rem;
+    align-items: start;
+  }
+
+  .home__publication-figure {
+    margin-top: 0;
   }
 }

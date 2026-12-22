@@ -24,6 +24,7 @@ author_profile: false
 
     <ul class="home__links" aria-label="Professional profiles">
       <li><a href="{{ site.author.uri }}">University profile</a></li>
+      <li><a href="{{ site.author.googlescholar }}">Google Scholar</a></li>
       <li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>
     </ul>
   </div>
@@ -57,17 +58,22 @@ author_profile: false
 
 <h2 id="publications">Publications</h2>
 
+{% assign featured_publications = site.publications | where_exp: "paper", "paper.featured_order != nil" | sort: "featured_order" %}
+<section class="home__featured-publications" aria-labelledby="selected-publications">
+  <h3 id="selected-publications">Selected publications</h3>
+  {% for publication in featured_publications %}
+    {% include home-publication.html publication=publication show_summary=true %}
+  {% endfor %}
+</section>
+
+<h3 id="all-publications">Full list</h3>
+
 See all publications on [Google Scholar]({{ site.author.googlescholar }}).
 
-<div class="home__panel home__panel--publications" role="region" aria-labelledby="publications" tabindex="0">
+<div class="home__panel home__panel--publications" role="region" aria-labelledby="all-publications" tabindex="0">
   {% assign publications = site.publications | sort: "date" | reverse %}
   {% for publication in publications %}
-    {% assign publication_year = publication.date | date: "%Y" %}
-    <article class="home__publication">
-      <h3>{{ publication.title | escape }}</h3>
-      <p><em>{{ publication.venue | escape }}</em>, {{ publication.publication_year | default: publication_year }}</p>
-      {{ publication.excerpt | markdownify }}
-    </article>
+    {% include home-publication.html publication=publication %}
   {% endfor %}
 </div>
 
